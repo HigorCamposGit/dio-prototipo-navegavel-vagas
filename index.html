@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HireFlow — Protótipo Navegável (Wireframe)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="workspace">
+    <!-- Barra superior informativa do Wireframe -->
+    <aside class="wireframe-meta">
+      <span class="badge-phase">WIREFRAME • MÉDIA FIDELIDADE</span>
+      <h1>Desafio DIO: Protótipo Navegável</h1>
+      <p>Interaja com o dispositivo ao lado: alterne entre <strong>Grid View</strong> e <strong>List View</strong>, filtre categorias, salve vagas e simule candidaturas.</p>
+    </aside>
+
+    <!-- Moldura do Protótipo Mobile (390x844) -->
+    <main class="device-frame" aria-label="Protótipo Mobile">
+      <div id="app-header"></div>
+
+      <section class="app-content" id="app-content">
+        <!-- Renderizado dinamicamente pelos componentes -->
+      </section>
+
+      <nav id="app-bottom-nav" aria-label="Navegação principal"></nav>
+
+      <!-- Overlay / Bottom Sheet para Detalhes e Candidatura -->
+      <div id="app-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
