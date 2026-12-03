@@ -3,7 +3,9 @@
 
 [![Acessar Protótipo Online](https://img.shields.io/badge/▶_Acessar_Protótipo_Navegável-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://higorcamposgit.github.io/dio-prototipo-navegavel-vagas/)
 
-Protótipo navegável de média fidelidade desenvolvido em **HTML5, CSS3 e JavaScript modular** para o desafio **Criando um Protótipo Navegável** para a **Formação UX Designer**.
+Protótipo navegável de média fidelidade desenvolvido em **HTML5, CSS3 e JavaScript modular** para o desafio **Criando um Protótipo Navegável** da Digital Innovation One (DIO).
+
+🔗 **Link direto para testar:** [https://higorcamposgit.github.io/dio-prototipo-navegavel-vagas/](https://higorcamposgit.github.io/dio-prototipo-navegavel-vagas/)
 
 ---
 
@@ -17,8 +19,6 @@ Protótipo navegável de média fidelidade desenvolvido em **HTML5, CSS3 e JavaS
 1. Clone este repositório:
    ```bash
    git clone [https://github.com/HigorCamposGit/dio-prototipo-navegavel-vagas.git](https://github.com/HigorCamposGit/dio-prototipo-navegavel-vagas.git)
-
----
 
 ## 🤝 Conecte-se Comigo
 
