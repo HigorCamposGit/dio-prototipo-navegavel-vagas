@@ -5,8 +5,6 @@
 
 Protótipo navegável de média fidelidade desenvolvido em **HTML5, CSS3 e JavaScript modular** para o desafio **Criando um Protótipo Navegável** para a **Formação UX Designer**.
 
-🔗 **Link direto para testar:** [https://higorcamposgit.github.io/dio-prototipo-navegavel-vagas/](https://higorcamposgit.github.io/dio-prototipo-navegavel-vagas/)
-
 ---
 
 ## Requisitos Atendidos
