@@ -15,10 +15,7 @@ Protótipo navegável de média fidelidade desenvolvido em **HTML5, CSS3 e JavaS
 - **Componentização:** Interface construída a partir de componentes reutilizáveis isolados em `js/components.js` (`Header`, `JobCard`, `BottomNav`, `JobModal`).
 - **Protótipo Navegável:** Fluxo completo entre abas (*Explorar*, *Salvas*, *Envios*), filtro por categorias, busca textual, visualização de detalhes da vaga em *Bottom Sheet* e simulação de candidatura.
 
-## Como Executar Localmente
-1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/HigorCamposGit/dio-prototipo-navegavel-vagas.git](https://github.com/HigorCamposGit/dio-prototipo-navegavel-vagas.git)
+---
 
 ## 🤝 Conecte-se Comigo
 
